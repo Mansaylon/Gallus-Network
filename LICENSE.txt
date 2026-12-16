@@ -1,0 +1,13 @@
+Gallus-Network – Gallus-Freeware
+Copyright (c) 2026 EUL.CH GmbH
+
+Gallus-Network darf kostenlos verwendet werden, privat und gewerblich.
+Die unveränderte Weitergabe ist erlaubt, sofern diese Lizenz und die Datei
+THIRD-PARTY-NOTICES.txt beiliegen und kein Entgelt für die Software verlangt wird.
+
+Lokale Speicherung, Netzwerkzugriffe für Diagnosen: keine Werbung, kein Tracking, kein Benutzerkonto,
+keine Cloud-Pflicht.
+
+Die Software wird ohne Gewährleistung bereitgestellt, soweit gesetzlich zulässig.
+Für Schäden durch die Nutzung wird keine Haftung übernommen, ausser bei Vorsatz
+oder grober Fahrlässigkeit.
