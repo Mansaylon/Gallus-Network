@@ -26,7 +26,7 @@ Die portable und die installierte Version verwenden unter demselben Windows-Kont
 
 Beide Varianten enthalten die .NET-Laufzeit. Die Installation funktioniert offline. Programm und Hilfe sind auf **Deutsch, Englisch, Französisch und Italienisch** verfügbar.
 
-Unter **Über → Nach Updates suchen** vergleichen Sie Ihre Version mit der neuesten stabilen Veröffentlichung auf GitHub. Die Abfrage erfolgt nur auf Klick und übermittelt keine Messdaten.
+Seit Version 0.20.0 prüft Gallus-Network beim Start auf GitHub, ob eine neue stabile Version verfügbar ist. Unter **Einstellungen → Aktualisierung** können Sie die automatische Prüfung ausschalten. **Über → Nach Updates suchen** bleibt jederzeit verfügbar. GitHub erhält Ihre IP-Adresse und die Programmversion. Es werden keine Messdaten übermittelt.
 
 <details>
 <summary>Wie prüfe ich die heruntergeladene Datei?</summary>
@@ -53,6 +53,12 @@ Vergleichen Sie den vollständigen Hash mit der SHA-256-Prüfsumme der jeweilige
 | Beide IP-Ziele antworten, die DNS-Abfrage schlägt fehl. | DNS-Server und angefragten Namen mit einem zweiten DNS-Server vergleichen |
 
 Einzelne Ziele können Ping-Anfragen blockieren. Ein fehlender Ping allein beweist deshalb keinen Ausfall des Internetanschlusses.
+
+## Webseitenvorschau und Geschwindigkeitstest
+
+Unter **Website** oder **Monitoring** öffnen Sie **Vorschau und Geschwindigkeit**. Für diese Funktion benötigen Sie Microsoft Edge. Wählen Sie Desktop, Tablet oder Smartphone und starten Sie den Test. Edge lädt die Seite samt JavaScript und Drittinhalten in einem temporären Profil. Die Ansicht simuliert die Bildschirmgrösse. Die Ladezeiten hängen von Ihrem Rechner und Ihrer Internetverbindung ab.
+
+Das Wasserfalldiagramm zeigt die ersten 100 Anfragen. **F1** erklärt die Messwerte. Wiederholen Sie den Test mit derselben Adresse und Ansicht, um zwei Aufnahmen zu vergleichen. Sie können die aktuelle Aufnahme als PNG speichern oder in einen PDF-Bericht einfügen.
 
 ## Weitere Funktionen
 
